@@ -103,8 +103,10 @@ Use production resources freely. Ask before anything destructive that can't be c
   - `personal`: everything else.
   - Any other label, such as Vercel's `hegargarcia`, covers both.
 - Pick the account by label from the task. If it's unclear which one applies, ask.
-- Slack posts as me, with a "Sent using @Hegar AI" footer. Its tools require a `token` input: pass
-  an empty string, and the linked account supplies the real token.
+- Slack acts as the "Hegar AI" bot, not as me. It has no search, and it reads and posts only where
+  it's a member: join public channels with `conversations.join`, and DM people through
+  `conversations.open` with their user ID. Its tools require a `token` input: pass an empty string,
+  and the linked account supplies the real token.
 
 ## Council
 
