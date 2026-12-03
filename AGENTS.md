@@ -95,8 +95,8 @@ Use production resources freely. Ask before anything destructive that can't be c
 ## Executor
 
 - External services live in the `executor` MCP server, not their own servers: Slack, Granola,
-  Supabase, Linear, PostHog, Sentry, Cloudflare, Vercel, Customer.io, Fablo and Mobbin. Search
-  Executor before saying you can't reach one of them.
+  Supabase, Linear, PostHog, Sentry, Cloudflare, Vercel, Customer.io, Fablo, Mobbin and X Ads.
+  Search Executor before saying you can't reach one of them.
 - Some apps have more than one account. Each call names one with `accountId`, and search lists every
   account with its label:
   - `fonzi`: Fonzi work, including Fonzi and Kumospace repos and the Fonzi Slack.
