@@ -107,6 +107,10 @@ Use production resources freely. Ask before anything destructive that can't be c
   it's a member: join public channels with `conversations.join`, and DM people through
   `conversations.open` with their user ID. Its tools require a `token` input: pass an empty string,
   and the linked account supplies the real token.
+- Send a Slack file in three steps: `files.getUploadUrlExternal` with `filename` and byte `length`;
+  `curl -sS -F file=@<path> '<upload_url>'` from the shell (pre-signed, no token); then
+  `files.completeUploadExternal` with `files` as `[{"id":"<file_id>","title":"..."}]` and a
+  `channel_id`. Never pass file contents through Executor.
 
 ## Council
 
