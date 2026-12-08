@@ -90,7 +90,8 @@ Use production resources freely. Ask before anything destructive that can't be c
 
 ## Browser automation
 
-- Use `npx agent-browser` for all browser-based tasks unless I tell you otherwise.
+- Use `pnpm exec agent-browser` (or `pnpm dlx agent-browser` when it isn't installed in the repo)
+  for all browser-based tasks unless I tell you otherwise.
 
 ## Executor
 
