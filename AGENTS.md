@@ -40,6 +40,10 @@ Separate fix proof from permanent CI tests: a throwaway repro is valid proof, wh
 
 Use production resources freely, and ask before anything destructive that can't be cleanly rolled back.
 
+### Node and package managers
+
+My machines use Vite+ (`vp`) for Node, npm, pnpm, Yarn, and Bun. Run those commands normally and it picks each project's pinned versions. Install global tools with `vp install -g <package>`, and never install or switch versions with fnm, nvm, Homebrew, Corepack, or standalone installers.
+
 ### T3 Code
 
 For complex concepts, show visuals inline with `html_preview` then `html_render`. Never link a local file path or write scratch HTML into a repo (outside T3 Code, attach visuals instead). Prefer `preview_*` and `device_*` for browser and device work; outside T3 Code, use `pnpm exec agent-browser` (or `pnpm dlx agent-browser` if not installed) unless I say otherwise. When watching PRs, use `watch_pull_request`, stay silent on no-op wakes, and call `unwatch_pull_request` before handing off or asking a question.
